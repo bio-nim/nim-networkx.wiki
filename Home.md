@@ -4,9 +4,6 @@ This is a [Nimlang](http://nim-lang.org/) port of (a subset of) the pure-Python 
 We intend to fill-in functionality as-needed. The underlying graph representation(s) could change at any time, for either efficiency or convenience.
 
 ## Some Bioinformatics projects using networkx
-* FALCON
-* FALCON_unzip
-* IsoSeq
 * ???
 
 ## Why Nim?
